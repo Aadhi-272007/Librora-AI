@@ -93,5 +93,4 @@ Thank you for using the Library Management System. Goodbye!
 
 ## Author
 - Name: AADHI
-- Program: AI/ML, Rajalakshmi Engineering College
 - GitHub: https://github.com/Aadhi-272007/Librora-AI
