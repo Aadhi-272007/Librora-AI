@@ -92,6 +92,6 @@ Thank you for using the Library Management System. Goodbye!
 ```
 
 ## Author
-- Name: <your name>
+- Name: AADHI
 - Program: AI/ML, Rajalakshmi Engineering College
-- GitHub: <your GitHub link>
+- GitHub: https://github.com/Aadhi-272007/Librora-AI
